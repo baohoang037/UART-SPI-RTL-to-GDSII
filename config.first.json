@@ -1,0 +1,8 @@
+{
+    "DESIGN_NAME": "apb_uart_spi",
+    "VERILOG_FILES": "dir::rtl/*.v",
+    "CLOCK_PORT": "pclk",
+    "CLOCK_PERIOD": 20,
+    "FP_CORE_UTIL": 40,
+    "PL_TARGET_DENSITY_PCT": 50
+}
