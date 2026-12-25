@@ -70,7 +70,7 @@ The top-level module [`rtl/apb_uart_spi.v`](rtl/apb_uart_spi.v) integrates the A
   </a>
   <br>
   <em>RTL hierarchy &amp; data/control flow diagram 
-    <code>docs/architecture.drawio</code></a></em>
+    <code>docs/architecture.png</code></a></em>
 </p>
 
 ### RTL Modules
