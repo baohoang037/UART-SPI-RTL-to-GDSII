@@ -1,0 +1,15 @@
+Standard cells (incl. tap cells)         1823
+Flip-flops                               283
+Die bounding box (um)                    0.0 0.0 174.245 184.965
+Utilization                              0.701
+Worst setup slack, all corners (ns)      6.241
+Worst hold slack, all corners (ns)       0.105
+Setup violations                         0
+Hold violations                          0
+Max slew violations (warning)            48
+Routed wire length (um)                  34286
+Magic DRC errors                         0
+KLayout DRC errors                       0
+LVS errors                               0
+Antenna violations                       0
+Total power (W)                          0.002
