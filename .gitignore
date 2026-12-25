@@ -1,0 +1,20 @@
+# LibreLane / CTW SEMI run outputs
+runs/
+*.log
+*.rpt
+
+# QuestaSim / Simulation artifacts
+work/
+transcript
+*.wlf
+*.vcd
+*.ucdb
+vsim.dbg
+modelsim.ini
+sim_out*
+
+# Python / OS / Editor
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
