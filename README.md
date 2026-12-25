@@ -69,7 +69,8 @@ The top-level module [`rtl/apb_uart_spi.v`](rtl/apb_uart_spi.v) integrates the A
     <img src="docs/architecture.png" alt="apb_uart_spi RTL Block Diagram" width="95%">
   </a>
   <br>
-  <em>RTL hierarchy &amp; data/control flow diagram — editable source: <a href="docs/architecture.drawio"><code>docs/architecture.drawio</code></a></em>
+  <em>RTL hierarchy &amp; data/control flow diagram 
+    <code>docs/architecture.drawio</code></a></em>
 </p>
 
 ### RTL Modules
